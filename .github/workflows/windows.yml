@@ -1,0 +1,21 @@
+name: Armar programa para Windows
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: .\compilar.bat
+        shell: cmd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GeneradorTXT-Windows
+          path: dist/GeneradorTXT

@@ -1,0 +1,14 @@
+build/
+dist/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Datos reales de deudores: nunca al repositorio
+*.xls
+*.xlsx
+*.xlsm
+*.txt
+*.TXT
+!recursos/*
